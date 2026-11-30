@@ -35,7 +35,7 @@ export default function Home() {
               <SplitText tag="h1" text={H1} className="display" textAlign="left" trigger="load" delay={22} duration={0.9} />
             )}
             <p className="lead hero__standfirst">
-              Find a workspace that fits the way you work: hot desks on the 9th floor at 81 Loop Street, Cape Town, inside the Charles Hope hotel. Book a site inspection or request a quote on WhatsApp.
+              Find a workspace that fits the way you work: hot desks on the 9th floor at 81 Loop Street, Cape Town, in its own building across the road from the Charles Hope hotel and Noah restaurant. Book a site inspection or request a quote on WhatsApp.
             </p>
             <div className="actions">
               <GlowWhatsAppButton page="Home" label="Book a site inspection on WhatsApp" />
@@ -100,10 +100,10 @@ export default function Home() {
             <div className="stack">
               <span className="overline">The hotel and Noah</span>
               <h2 className="h2" id="hotel-heading">
-                Part of the Charles Hope hotel
+                Across the road from the hotel and Noah
               </h2>
-              <p>Charles Hope Coworking Space sits inside Charles Hope, a 41-room boutique hotel, so you get more than a desk.</p>
-              <p>Monthly tenants get a discount at Noah, the on-site restaurant, for client lunches, coffee and after-work drinks. Ask us on WhatsApp for the current discount.</p>
+              <p>Charles Hope Coworking Space is in its own building at 81 Loop Street, across the road from Charles Hope, a 41-room boutique hotel, and Noah restaurant at 78 Loop Street, so you get more than a desk.</p>
+              <p>Monthly tenants get a discount at Noah, the restaurant across the road, for client lunches, coffee and after-work drinks. Noah food and drinks can be brought over. Ask us on WhatsApp for the current discount.</p>
               <p>Corporate accommodation rates are available at Charles Hope for your visiting clients, colleagues, or yourself when you are in town. Ask us on WhatsApp for those rates.</p>
               <p>Hotel guests can work from the coworking space at R200 a day.</p>
               <PriceNote />

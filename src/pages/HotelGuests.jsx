@@ -44,8 +44,8 @@ export default function HotelGuests() {
         <div className="container split split--center">
           <Photo id="space-entrance" tall />
           <div className="stack">
-            <h2 className="h2" id="hg-benefits">Part of the Charles Hope hotel</h2>
-            <p>Charles Hope is a 41-room boutique hotel, and Noah is the on-site restaurant.</p>
+            <h2 className="h2" id="hg-benefits">The hotel and Noah, across the road</h2>
+            <p>Charles Hope is a 41-room boutique hotel at 78 Loop Street, and Noah is the restaurant across the road from the coworking space. Noah food and drinks can be brought over.</p>
             <p>
               Monthly tenants get a discount at Noah for client lunches, coffee and after-work drinks. The hotel guest cowork rate does not include the Noah discount. Ask us on WhatsApp for the current monthly-tenant discount.
             </p>

@@ -15,7 +15,7 @@ export default function Amenities() {
   return (
     <Page pageKey="amenities">
       <PageHeader eyebrow="On the floor" title="Amenities">
-        <p className="lead">Charles Hope Coworking Space sits on the 9th floor at 81 Loop Street, inside the Charles Hope hotel.</p>
+        <p className="lead">Charles Hope Coworking Space sits on the 9th floor of its own building at 81 Loop Street, across the road from the Charles Hope hotel and Noah restaurant.</p>
       </PageHeader>
 
       <section className="section section--white" aria-labelledby="a-work">
@@ -67,7 +67,7 @@ export default function Amenities() {
             <div className="stack">
               <h2 className="h2" id="a-noah">Noah</h2>
               <p>
-                Noah is the hotel's restaurant, on site. Coworking members are welcome at Noah during the restaurant's own opening hours. Monthly tenants get a discount at Noah; ask us on WhatsApp for the current discount. The hotel guest cowork rate does not include the Noah discount.
+                Noah is the restaurant across the road at 78 Loop Street, next to the Charles Hope hotel. Coworking members are welcome at Noah during the restaurant's own opening hours, and Noah food and drinks can be brought over. Monthly tenants get a discount at Noah; ask us on WhatsApp for the current discount. The hotel guest cowork rate does not include the Noah discount.
               </p>
               <div className="actions">
                 <WhatsAppButton page="Amenities" template="noah" label="Ask us on WhatsApp" />
@@ -78,7 +78,7 @@ export default function Amenities() {
             <div className="stack">
               <h2 className="h2" id="a-hotel">The hotel</h2>
               <p>
-                You are working inside a 41-room boutique hotel. Please use hotel areas with the same care as other guests, and follow hotel rules on access, noise and visitors. Corporate accommodation rates are available; ask us on WhatsApp.
+                The Charles Hope hotel is a 41-room boutique hotel across the road at 78 Loop Street. If you visit the hotel, please use hotel areas with the same care as other guests, and follow hotel rules on access, noise and visitors. Corporate accommodation rates are available; ask us on WhatsApp.
               </p>
               <Photo id="lws-close" caption="Arrival" />
             </div>

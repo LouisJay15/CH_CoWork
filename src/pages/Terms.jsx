@@ -15,7 +15,7 @@ export default function Terms() {
           <p>
             By sending an enquiry you agree that we may contact you about your request and store your details for that purpose, in line with the <Link className="link" to="/privacy">privacy notice</Link> on this site.
           </p>
-          <p>Please use the workspace and the hotel areas with care, and follow hotel rules on access, noise and visitors.</p>
+          <p>Please use the workspace with care. If you visit the Charles Hope hotel or Noah, across the road, follow their rules on access, noise and visitors.</p>
         </div>
       </section>
     </Page>

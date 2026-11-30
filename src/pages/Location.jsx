@@ -37,7 +37,7 @@ export default function Location() {
                 <a className="link" href={`mailto:${EMAIL}`}>{EMAIL}</a>
               </li>
             </ul>
-            <p>The workspace is inside the Charles Hope hotel, a 41-room boutique hotel. Come to 81 Loop Street and take the lift to the 9th floor.</p>
+            <p>The workspace is in its own building at 81 Loop Street, on the 9th floor, across the road from the Charles Hope hotel, a 41-room boutique hotel, and Noah restaurant at 78 Loop Street. Come to 81 Loop Street and take the lift to the 9th floor. Noah food and drinks can be brought over.</p>
             <p>Please ask when you book if you need parking advice.</p>
             <div className="actions">
               <WhatsAppButton page="Location" label="Book a site inspection on WhatsApp" />

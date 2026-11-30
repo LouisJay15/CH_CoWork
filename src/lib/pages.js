@@ -5,7 +5,7 @@ export const PAGES = {
     name: "Home",
     title: "Charles Hope Coworking Space | Hot desks at 81 Loop Street, Cape Town",
     description:
-      "Professional hot desks on the 9th floor at 81 Loop Street, Cape Town, inside the Charles Hope hotel. Book a site inspection on WhatsApp.",
+      "Professional hot desks on the 9th floor at 81 Loop Street, Cape Town, in its own building across the road from the Charles Hope hotel and Noah restaurant. Book a site inspection on WhatsApp.",
   },
   desks: {
     path: "/desks-and-pricing",
@@ -37,7 +37,7 @@ export const PAGES = {
     path: "/location",
     name: "Location",
     title: "Location | Charles Hope Coworking Space, 81 Loop Street",
-    description: "Charles Hope Coworking Space is on the 9th floor at 81 Loop Street, Cape Town, inside the Charles Hope hotel.",
+    description: "Charles Hope Coworking Space is on the 9th floor of its own building at 81 Loop Street, Cape Town, across the road from the Charles Hope hotel and Noah restaurant.",
   },
   faq: {
     path: "/faq",

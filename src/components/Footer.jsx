@@ -13,7 +13,7 @@ export default function Footer() {
           <div className="stack" style={{ "--stack": "12px" }}>
             <h2>Charles Hope Coworking Space</h2>
             <p>81 Loop Street, 9th floor, Cape Town</p>
-            <p>Inside the Charles Hope hotel, a 41-room boutique hotel. Noah is the on-site restaurant.</p>
+            <p>In its own building, across the road from the Charles Hope hotel, a 41-room boutique hotel, and Noah restaurant at 78 Loop Street. Noah food and drinks can be brought over.</p>
           </div>
           <address className="footer-contact">
             <span className="overline">Contact</span>
