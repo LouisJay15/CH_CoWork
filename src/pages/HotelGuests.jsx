@@ -12,7 +12,7 @@ export default function HotelGuests() {
     <Page pageKey="hotelGuests" stickyTemplate="hotel-guest">
       <PageHeader eyebrow="Hotel guests" title="For guests of the Charles Hope hotel">
         <p className="lead">
-          If you are staying at the Charles Hope hotel, you can use Charles Hope Coworking Space at the hotel guest rate of R200, with full access to the cowork amenities, except the Noah discount.
+          If you are staying at the Charles Hope hotel, you can use Charles Hope Coworking Space at the hotel guest rate of R200, with access to the shared workspace, coffee, the glass meeting pod and the phone booths, except the Noah discount. The boardroom is not included as unlimited free use. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.
         </p>
       </PageHeader>
 

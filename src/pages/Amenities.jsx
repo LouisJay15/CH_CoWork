@@ -6,7 +6,7 @@ import { PriceNote } from "../components/Notes.jsx";
 import { FadeContent } from "../reactbits/lazy.jsx";
 
 const ROOMS = [
-  { photo: "space-boardroom", title: "Boardrooms", room: "boardroom", text: "Three boardrooms. R1,500 for four hours, or R4,000 for a full day." },
+  { photo: "space-boardroom", title: "Boardrooms", room: "boardroom", text: "Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages." },
   { photo: null, title: "Glass meeting pod", room: "pod", text: "Included in the desk rates, with no separate charge." },
   { photo: "space-callpods", title: "Phone booths (call pods)", room: "booth", text: "Included in the desk rates, with no separate charge." },
 ];
@@ -41,7 +41,7 @@ export default function Amenities() {
             <div className="section-head">
               <h2 className="h2" id="a-rooms">Rooms you can book</h2>
               <p>
-                The three boardrooms, the glass meeting pod and the phone booths can be booked by time slot by tenants and day guests. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, with no separate charge. A private workspace is R450 per day. A boardroom is R1,500 for four hours, or R4,000 for a full day. Ask on WhatsApp for a time.
+                The glass meeting pod and the phone booths can be booked by time slot by tenants and day guests. They are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, with no separate charge. A private workspace is R450 per day. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. Ask on WhatsApp for a time.
               </p>
               <PriceNote />
             </div>

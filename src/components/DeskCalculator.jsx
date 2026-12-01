@@ -166,6 +166,9 @@ export default function DeskCalculator({
               ]}
             />
             <NumberField label="How many slots?" value={s.slots} min={SLOTS_MIN} onChange={(slots) => update({ slots })} />
+            <p className="caption hint-text">
+              Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. This estimate is for paid exclusive use.
+            </p>
           </>
         )}
       </form>
