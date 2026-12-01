@@ -4,7 +4,7 @@
 **Place:** 81 Loop Street, 9th floor, Cape Town, inside the Charles Hope hotel (a 41-room boutique hotel)  
 **Restaurant:** Noah, on site  
 **For:** Lovable to build and host the marketing site, following this plan step by step  
-**Source of truth:** `CharlesHope_CoWork_Lovable_Website_Guide.md` for rates, colours, assets and confirmed facts, together with the locked rules in section 0 of this plan (WhatsApp prefills that name the page, prices shown incl. VAT, the confirmed boardroom rates, a Screen desk with two monitors, the glass pod and phone booths included in desk rates, the hotel and Noah benefits with no figures, rooms bookable by time slot on WhatsApp, telephone 021 600 6826 as a secondary contact, hosting on the default Lovable URL, and no data-storing form in this version). If a rate, address or photograph were to conflict, section 0 and the guide win over any later flourish in a component description.  
+**Source of truth:** `CharlesHope_CoWork_Lovable_Website_Guide.md` for rates, colours, assets and confirmed facts, together with the locked rules in section 0 of this plan (WhatsApp prefills that name the page, prices shown incl. VAT, the confirmed boardroom rates, a Screen desk with two monitors, the glass pod and phone booths included in desk rates, the hotel and Noah benefits with no figures, the boardroom booking rule (one hour per company in every 4-hour cycle at no extra charge; longer exclusive use is a paid booking), rooms bookable by time slot on WhatsApp, telephone 021 600 6826 as a secondary contact, hosting on the default Lovable URL, and no data-storing form in this version). If a rate, address or photograph were to conflict, section 0 and the guide win over any later flourish in a component description.  
 **Status:** Builder execution plan and draft copy only. Nothing in this file is to be published as a public page.  
 **Hosting:** Lovable hosts the site on its default Lovable URL. There is no custom domain yet. Do not register or connect a domain from this plan. A custom domain can be connected later, at which point `SITE_URL` is updated. Set `SITE_URL` to the project's default Lovable HTTPS URL (no trailing slash) as soon as the project exists, and use that constant for canonical tags, `sitemap.xml`, Open Graph and JSON-LD.
 
@@ -490,7 +490,7 @@ export const TOUR_STOPS = [
   { id: "entrance",   photo: "01-entrance-live-work-stay",    heading: "Arrive on the 9th floor", line: "Take the lift to the 9th floor at 81 Loop Street.", time: 0 },
   { id: "reception",  photo: "07-reception-charleshope-wall", heading: "Reception",               line: "Charles Hope Cowork sits inside Charles Hope, a 41-room boutique hotel.", time: 0 },
   { id: "desks",      photo: "05-open-plan-desks",            heading: "Open-plan desks",         line: "Choose a Basic desk, or a Screen desk with two monitors. Coffee is included.", time: 0 },
-  { id: "boardrooms", photo: "02-meeting-room-screen",        heading: "Three boardrooms",        line: "Book a boardroom for four hours or a full day, by time slot on WhatsApp.", time: 0 },
+  { id: "boardrooms", photo: "02-meeting-room-screen",        heading: "Three boardrooms",        line: "Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.", time: 0 },
   { id: "pod",        photo: "03-glass-meeting-pod",          heading: "Glass meeting pod",       line: "Included in the desk rates. Book a time slot on WhatsApp.", time: 0 },
   { id: "booths",     photo: "04-phone-booths",               heading: "Phone booths",            line: "For calls, included in the desk rates. Book a time slot on WhatsApp.", time: 0 },
   { id: "lounge",     photo: "06-lounge-city-view",           heading: "Lounge with city views",  line: "Part of the floor, open to everyone working here.", time: 0 },
@@ -942,7 +942,7 @@ Four `SpotlightPriceCard` items (or a table plus cards):
 | Hotel guests | R200 | per day | `/hotel-guests` |
 | Private workspace | R450 | per day | `/desks-and-pricing` |
 
-A fifth line or a footnote is allowed: `Boardroom R1,500 for four hours, or R4,000 for a full day.`
+A fifth line or a footnote is allowed, and must state the booking rule: `Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.`
 
 #### Section H6. Close band
 
@@ -988,7 +988,7 @@ A Screen desk is a Basic desk with two monitors.
 **Final copy (included):**
 
 ```
-What is included: a desk and chair, power, Wi-Fi, coffee, and access to the shared workspace. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, and are booked by time slot on WhatsApp. The boardrooms are charged separately (see rates below). Printing is available on request. The lounge is part of the floor (see Amenities).
+What is included: a desk and chair, power, Wi-Fi, coffee, and access to the shared workspace. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, and are booked by time slot on WhatsApp. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. Printing is available on request. The lounge is part of the floor (see Amenities).
 ```
 
 Do not publish a Wi-Fi speed. Do not list a printer model.
@@ -1004,7 +1004,7 @@ Photograph: `05-open-plan-desks.jpg`.
 **Final copy:**
 
 ```
-There are three boardrooms. Tenants and day guests can book a time slot for a boardroom, the glass meeting pod or a phone booth. Ask on WhatsApp to check a time. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate. There is no separate charge for those rooms. Boardrooms are charged separately.
+There are three boardrooms. The glass meeting pod and the phone booths can be booked by time slot by tenants and day guests. Ask on WhatsApp to check a time. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate. There is no separate charge for those rooms. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.
 ```
 
 `RateTable`:
@@ -1079,7 +1079,7 @@ Link: `See monthly desks` to `/desks-and-pricing`.
 **Final copy:**
 
 ```
-If you are staying at the Charles Hope hotel, you can use Charles Hope Cowork at the hotel guest rate of R200, with full access to the cowork amenities, except the Noah discount.
+If you are staying at the Charles Hope hotel, you can use Charles Hope Cowork at the hotel guest rate of R200, with access to the shared workspace, coffee, the glass meeting pod and the phone booths, except the Noah discount. The boardroom is not included as unlimited free use. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.
 
 The hotel guest rate is R200 per day. Prices shown incl. VAT. Please book through WhatsApp or through the hotel desk, and bring your room confirmation when you arrive.
 ```
@@ -1135,7 +1135,7 @@ Photographs: `05-open-plan-desks.jpg`, `06-lounge-city-view.jpg`.
 **H2:** `Rooms you can book`
 
 ```
-The three boardrooms, the glass meeting pod and the phone booths can be booked by time slot by tenants and day guests. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, with no separate charge. A private workspace is R450 per day. A boardroom is R1,500 for four hours, or R4,000 for a full day. Ask on WhatsApp for a time.
+The glass meeting pod and the phone booths can be booked by time slot by tenants and day guests. They are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, with no separate charge. A private workspace is R450 per day. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. Ask on WhatsApp for a time.
 ```
 
 Do not publish a room capacity or headcount.
@@ -1220,13 +1220,13 @@ A Screen desk is a Basic desk with two monitors.
 Yes. All prices on this site are shown incl. VAT. Please ask if you need a tax invoice.
 
 **I am staying at the hotel. Can I use a desk?**  
-Yes. Hotel guests can use the workspace at R200 a day, with full access to cowork amenities except the Noah discount.
+Yes. Hotel guests can use the workspace at R200 a day, with access to the shared workspace, coffee, the glass meeting pod and the phone booths, except the Noah discount. The pod and booths are booked by time slot. The boardroom is not included as unlimited free use. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.
 
 **Can I come for just one day?**  
 Yes. Day rates are R280 for a Basic desk and R350 for a Screen desk if you are not on a monthly plan.
 
 **Can I book a boardroom or a pod?**  
-Yes. There are three boardrooms. Tenants and day guests can book a time slot for a boardroom, the glass meeting pod or a phone booth. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, with no separate charge. A private workspace is R450 per day. A boardroom is R1,500 for four hours, or R4,000 for a full day. Message us on WhatsApp to check a time.
+Yes. There are three boardrooms. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, with no separate charge, and are booked by time slot. A private workspace is R450 per day. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. Message us on WhatsApp to check a time.
 
 **Is coffee included?**  
 Yes. Coffee is included in the desk rates. Printing is available on request.
@@ -1339,7 +1339,7 @@ Set `lang="en-ZA"`. Define a single constant `SITE_URL` set to the project's def
 | Desks and pricing | Desks and pricing \| Charles Hope Cowork | Basic desks from R3,000 a month and R280 a day, Screen desks from R3,750 a month and R350 a day. Prices incl. VAT. |
 | Day pass | Day pass \| Charles Hope Cowork | A day pass at Charles Hope Cowork: R280 for a Basic desk, R350 for a Screen desk. Book on WhatsApp. |
 | Hotel guests | Hotel guests \| Charles Hope Cowork | Staying at the Charles Hope hotel? Use the cowork space at the R200 guest rate. Enquire on WhatsApp. |
-| Amenities | Amenities \| Charles Hope Cowork | Open-plan desks, three boardrooms, a glass pod, phone booths and a lounge with city views on the 9th floor at 81 Loop Street. |
+| Amenities | Amenities \| Charles Hope Cowork | Open-plan desks, three boardrooms, a glass pod and phone booths on the 9th floor at 81 Loop Street. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. |
 | Location | Location \| Charles Hope Cowork, 81 Loop Street | Charles Hope Cowork is on the 9th floor at 81 Loop Street, Cape Town, inside the Charles Hope hotel. |
 | FAQ | Questions \| Charles Hope Cowork | VAT, day passes, hotel guest rates, coffee and how to book a site inspection at Charles Hope Cowork. |
 | Book | Book a site inspection \| Charles Hope Cowork | Message Charles Hope Cowork on WhatsApp at +27 68 947 8807 to book a site inspection and request a quote. |
@@ -1575,14 +1575,14 @@ Run these after Phase D and again after Phase E. A page is not done if any of it
 - [ ] Hotel and Noah band mentions the monthly-tenant Noah discount and corporate accommodation rates, with no figures, and an "Ask us on WhatsApp" control
 - [ ] Hotel guest rate is shown as R200 per day
 - [ ] The tour has all seven stops, each with its supplied photograph and alt text, and `Skip the tour` jumps to the estimate
-- [ ] Rates at a glance match the four published desk and guest figures, plus the boardroom footnote at R1,500 and R4,000 with no 'to confirm' flag
+- [ ] Rates at a glance match the four published desk and guest figures, plus the boardroom footnote stating: Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. with no 'to confirm' flag
 
 ### 16.3 Desks and pricing
 
 - [ ] Desk table: Basic R3,000 / R280, Screen R3,750 / R350
 - [ ] Screen copy says the desk includes two monitors, and does not invent a monitor size
 - [ ] Room table: private workspace R450, boardroom R1,500 / R4,000
-- [ ] Copy states that there are three boardrooms, and that tenants and day guests can book a boardroom, the glass pod and phone booths by time slot on WhatsApp, and that the pod and booths are included in monthly, day-pass and hotel-guest desk rates, with no separate charge
+- [ ] Copy states that there are three boardrooms, that the glass pod and phone booths are included in monthly, day-pass and hotel-guest desk rates with no separate charge and are booked by time slot on WhatsApp, and that: Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.
 - [ ] Full calculator passes tests T1 to T22 and E1 to E12
 - [ ] Private workspace totals ignore the desk slider
 - [ ] Find your setup stays in sync with the calculator and does not ask for an email
@@ -1605,7 +1605,7 @@ Run these after Phase D and again after Phase E. A page is not done if any of it
 ### 16.6 Amenities
 
 - [ ] Coffee is listed as included in the desk rates. Printing is available on request. No invented Wi-Fi speed
-- [ ] Bookable rooms include the three boardrooms (charged), and the glass pod and phone booths (included in desk rates), via WhatsApp, with no separate pod or booth price
+- [ ] Bookable rooms include the three boardrooms (Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.), and the glass pod and phone booths (included in desk rates), via WhatsApp, with no separate pod or booth price
 - [ ] Boardroom full-day rate is R4,000 with no 'to confirm' flag
 - [ ] No published room capacity or headcount
 - [ ] Noah and hotel sections match section 11.5
@@ -1655,7 +1655,7 @@ Run these after Phase D and again after Phase E. A page is not done if any of it
 
 The live site must not show bracket tokens, "to confirm" flags, "working assumption" notes, or "this will be published later" lines. If a fact is not confirmed, omit it.
 
-These are confirmed and must be published: all prices incl. VAT; boardroom full day R4,000; a Screen desk includes two monitors; the glass meeting pod and the phone booths are included in monthly, day-pass and hotel-guest desk rates and are booked by time slot on WhatsApp; coffee is included in the desk rates; telephone 021 600 6826 is the secondary contact; email louis@charleshope.co.uk; the responsible party is CHARLES HOPE SA (PTY) LTD; the site is hosted on the default Lovable URL, with `SITE_URL` set to that URL; monthly desks have no minimum term; there are three boardrooms; visitors take the lift to the 9th floor.
+These are confirmed and must be published: all prices incl. VAT; boardroom full day R4,000; a Screen desk includes two monitors; the glass meeting pod and the phone booths are included in monthly, day-pass and hotel-guest desk rates and are booked by time slot on WhatsApp; Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. Coffee is included in the desk rates; telephone 021 600 6826 is the secondary contact; email louis@charleshope.co.uk; the responsible party is CHARLES HOPE SA (PTY) LTD; the site is hosted on the default Lovable URL, with `SITE_URL` set to that URL; monthly desks have no minimum term; there are three boardrooms; visitors take the lift to the 9th floor.
 
 Quietly omit from the live site (do not invent, and do not show a placeholder):
 

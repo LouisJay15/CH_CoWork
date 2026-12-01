@@ -135,7 +135,7 @@ export default function Home() {
             <SpotlightPriceCard title="Private workspace" priceLabel="R450" period="per day" to="/desks-and-pricing" linkLabel="See rooms" />
           </div>
           <p className="caption" style={{ marginTop: 16 }}>
-            Boardroom R1,500 for four hours, or R4,000 for a full day.
+            Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.
           </p>
         </div>
       </section>

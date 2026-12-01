@@ -41,7 +41,7 @@ export default function DesksPricing() {
             />
             <p>A Screen desk is a Basic desk with two monitors.</p>
             <p>
-              What is included: a desk and chair, power, Wi-Fi, coffee, and access to the shared workspace. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, and are booked by time slot on WhatsApp. The boardrooms are charged separately (see rates below). Printing is available on request. The lounge is part of the floor (see <Link className="link" to="/amenities">Amenities</Link>).
+              What is included: a desk and chair, power, Wi-Fi, coffee, and access to the shared workspace. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate, and are booked by time slot on WhatsApp. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. Printing is available on request. The lounge is part of the floor (see <Link className="link" to="/amenities">Amenities</Link>).
             </p>
             <p>
               <Link className="link" to="/hotel-guests">Hotel guests see the Hotel guests page for the R200 guest rate.</Link>
@@ -56,7 +56,7 @@ export default function DesksPricing() {
           <div className="stack" style={{ "--stack": "20px" }}>
             <h2 className="h2" id="rooms-heading">Rooms and private workspace</h2>
             <p>
-              There are three boardrooms. Tenants and day guests can book a time slot for a boardroom, the glass meeting pod or a phone booth. Ask on WhatsApp to check a time. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate. There is no separate charge for those rooms. Boardrooms are charged separately.
+              There are three boardrooms. The glass meeting pod and the phone booths can be booked by time slot by tenants and day guests. Ask on WhatsApp to check a time. The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate. There is no separate charge for those rooms. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.
             </p>
             <RateTable
               columns={["Room", "Rate"]}

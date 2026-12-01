@@ -337,6 +337,11 @@ export default function EnquiryForm({ page, kinds = ["booking", "question"], ini
               <p className="caption">This estimate is not a quote. We will confirm availability and the final amount.</p>
             </div>
           )}
+          {b.product === "boardroom" && (
+            <p className="note" style={{ marginTop: 20 }}>
+              Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages. The estimate below is for paid exclusive use.
+            </p>
+          )}
           {(b.product === "glass-meeting-pod" || b.product === "phone-booth") && (
             <p className="note" style={{ marginTop: 20 }}>
               The glass meeting pod and the phone booths are included in the monthly and day-pass desk rates, and in the hotel guest desk rate.
