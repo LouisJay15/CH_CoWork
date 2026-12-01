@@ -16,6 +16,7 @@ export default function Terms() {
             By sending an enquiry you agree that we may contact you about your request and store your details for that purpose, in line with the <Link className="link" to="/privacy">privacy notice</Link> on this site.
           </p>
           <p>Please use the workspace with care. If you visit the Charles Hope hotel or Noah, across the road, follow their rules on access, noise and visitors.</p>
+          <p>Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.</p>
         </div>
       </section>
     </Page>

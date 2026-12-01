@@ -31,7 +31,7 @@ export const PAGES = {
     name: "Amenities",
     title: "Amenities | Charles Hope Coworking Space",
     description:
-      "Open-plan desks, three boardrooms, a glass pod, phone booths and a lounge with city views on the 9th floor at 81 Loop Street.",
+      "Open-plan desks, three boardrooms, a glass pod and phone booths on the 9th floor at 81 Loop Street. Tenants and members may book the boardroom for a maximum of one hour per company in every 4-hour cycle, at no extra charge. Book a time slot on WhatsApp at +27 68 947 8807. Exclusive use for longer than an hour is a paid booking: R1,500 for four hours or R4,000 for a full day, incl. VAT. The full day includes standard filter coffee and rooibos tea. Other coffees and drinks use the existing drinks packages.",
   },
   location: {
     path: "/location",
@@ -43,7 +43,7 @@ export const PAGES = {
     path: "/faq",
     name: "FAQ",
     title: "Questions | Charles Hope Coworking Space",
-    description: "VAT, day passes, hotel guest rates, coffee and how to book a site inspection at Charles Hope Coworking Space.",
+    description: "VAT, day passes, hotel guest rates, coffee, boardroom booking and how to book a site inspection at Charles Hope Coworking Space.",
   },
   book: {
     path: "/book",
